@@ -1,9 +1,9 @@
 import axios from "axios";
 import { toast } from "react-toastify";
 
-const sharesUrl = "http://localhost:8080/api/shares";
-const transferUrl = "http://localhost:8080/api/shares/transfer";
-const metaUrl = "http://localhost:8080/api/metadata";
+const sharesUrl = "https://share-holders.storks.cloud/api/shares";
+const transferUrl = "https://share-holders.storks.cloud/api/shares/transfer";
+const metaUrl = "https://share-holders.storks.cloud/api/metadata";
 
 const getShares = async () => {
   const res = await axios.get(sharesUrl);
