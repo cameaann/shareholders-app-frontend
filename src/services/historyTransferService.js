@@ -1,8 +1,8 @@
 import axios from "axios";
 import { toast } from "react-toastify";
 
-const historyTransferUrl = "http://localhost:8080/api/transfer-history";
-const paymentDateUrl = "http://localhost:8080/api/transfer-history/";
+const historyTransferUrl = "https://share-holders.storks.cloud/api/transfer-history";
+const paymentDateUrl = "https://share-holders.storks.cloud/api/transfer-history/";
 
 const getHistoryTransferNotes = async () => {
   const res = await axios.get(historyTransferUrl);

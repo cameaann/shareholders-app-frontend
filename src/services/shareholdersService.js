@@ -1,8 +1,8 @@
 import axios from "axios";
 import { toast } from "react-toastify";
 
-const devUrl = "http://localhost:8080/health";
-const shareHoldersUrl = "http://localhost:8080/api/shareholders";
+const devUrl = "https://share-holders.storks.cloud/health";
+const shareHoldersUrl = "https://share-holders.storks.cloud/api/shareholders";
 
 const getStatus = async () => {
   const res = await axios.get(devUrl);
